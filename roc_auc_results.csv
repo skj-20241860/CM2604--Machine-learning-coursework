@@ -1,0 +1,7 @@
+Model,ROC-AUC
+KNN Baseline,0.7896096515022346
+KNN Tuned,0.8157224418093983
+Logistic Regression Baseline,0.8421349040274871
+Logistic Regression Tuned,0.8408638817845979
+Random Forest Baseline,0.8185099072567104
+Random Forest Tuned,0.8411209279495724
